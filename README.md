@@ -1,169 +1,277 @@
-\<!-- ═══════════════════════ HEADER ═══════════════════════ -->
+<!--
+  ╔══════════════════════════════════════════════════════╗
+  ║              PRIYESH KATHE — PROFILE                  ║
+  ║                  MIDNIGHT EDITION                     ║
+  ╚══════════════════════════════════════════════════════╝
+-->
 
-\<div align="center">
+<div align="center">
 
-\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=220&section=header&text=PRIYESH%20KATHE&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=Building%20Ideas%20Into%20Reality&descAlignY=58&descSize=17&animation=fadeIn](https://capsule-render.vercel.app/api?type=waving\&color=0:0f2027,50:203a43,100:2c5364\&height=220\&section=header\&text=PRIYESH%20KATHE\&fontSize=48\&fontColor=ffffff\&fontAlignY=38\&desc=Building%20Ideas%20Into%20Reality\&descAlignY=58\&descSize=17\&animation=fadeIn)" width="100%" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=venom&height=280&text=PRIYESH%20KATHE&fontSize=65&fontColor=00E5FF&stroke=00B8D9&strokeWidth=1&animation=fadeIn&color=0:050816,50:101B35,100:170D2E&desc=SOFTWARE%20DEVELOPER%20%7C%20IT%20ENGINEERING&descSize=15&descAlignY=72&descColor=B8C7E0"/>
 
-\<a href="[https://git.io/typing-svg](https://git.io/typing-svg)">
-\<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&pause=1000&color=00D9FF&center=true&vCenter=true&width=600&lines=Full-Stack+Developer;IT+Engineering+Student;Exploring+AI+%26+Machine+Learning;Always+Learning.+Always+Building](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=500\&size=19\&pause=1000\&color=00D9FF\&center=true\&vCenter=true\&width=600\&lines=Full-Stack+Developer;IT+Engineering+Student;Exploring+AI+%26+Machine+Learning;Always+Learning.+Always+Building)." alt="Typing SVG" />
-\</a>
+<br/>
 
-\<p>
-&#x20; \<a href="[https://github.com/priyeshkathe](https://github.com/priyeshkathe)">
-&#x20;   \<img src="[https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge\&logo=github)" />
-&#x20; \</a>
-&#x20; \<a href="[https://priyeshkathe.netlify.app/](https://priyeshkathe.netlify.app/)">
-&#x20;   \<img src="[https://img.shields.io/badge/Portfolio-Visit-00C7B7?style=for-the-badge&logo=googlechrome&logoColor=white](https://img.shields.io/badge/Portfolio-Visit-00C7B7?style=for-the-badge\&logo=googlechrome\&logoColor=white)" />
-&#x20; \</a>
-\</p>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=2800&pause=900&color=00E5FF&center=true&vCenter=true&width=650&lines=console.log(%22Hello%2C+World!%22);Turning+ideas+into+working+software.;Building.+Learning.+Experimenting.;Exploring+the+future+of+AI." />
 
-\</div>
+<br/><br/>
+
+<a href="https://priyeshkathe.netlify.app/">
+<img src="https://img.shields.io/badge/PORTFOLIO-00E5FF?style=for-the-badge&logo=vercel&logoColor=050816"/>
+</a>
+<a href="https://github.com/priyeshkathe?tab=repositories">
+<img src="https://img.shields.io/badge/EXPLORE%20REPOS-151B2D?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+<a href="mailto:priyeshkathe1234@gmail.com">
+<img src="https://img.shields.io/badge/LET'S%20CONNECT-8B5CF6?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
+
+<br/><br/>
+
+<img src="https://komarev.com/ghpvc/?username=priyeshkathe&style=for-the-badge&color=151B2D&label=PROFILE+VISITORS"/>
+
+</div>
 
 ---
 
-\<!-- ═══════════════════════ ABOUT ME ═══════════════════════ -->
+<div align="center">
 
-## 💫 About Me
+### `01 / THE DEVELOPER`
 
-```yaml
-name: Priyesh Kathe
-role: Fourth-Year IT Engineering Student
-location: India 🇮🇳
+**Not just writing code. Understanding how things work.**
 
-interests:
-  - Full-Stack Development
-  - Software Engineering
-  - Artificial Intelligence & ML
-  - Data Structures & Algorithms
+</div>
 
-currently_learning:
-  - Java & DSA
-  - Backend Development
-  - AI & Machine Learning
+```js
+const priyesh = {
+    name: "Priyesh Kathe",
+    role: "Fourth-Year IT Engineering Student",
+    location: "India 🇮🇳",
 
-mindset: "Learn. Build. Break. Fix. Repeat."
+    interests: [
+        "Full-Stack Development",
+        "Software Engineering",
+        "Artificial Intelligence",
+        "Problem Solving"
+    ],
+
+    currentlyExploring: [
+        "Java & Data Structures",
+        "Backend Engineering",
+        "AI / Machine Learning"
+    ],
+
+    philosophy: "Learn deeply. Build consistently."
+};
 ```
 
-- 💻 Passionate about building practical and meaningful applications.
-- 🚀 Enjoy turning ideas into real-world projects.
-- 🧠 Focused on problem-solving and strengthening development fundamentals.
-- 🤖 Exploring the intersection of software development and AI.
-- 🤝 Open to collaboration, internships, and new opportunities.
+I enjoy understanding problems, experimenting with ideas, and turning concepts into functional applications.
+
+My development journey revolves around building practical projects, strengthening programming fundamentals, and exploring technologies that solve real-world problems.
+
+**Currently focused on:** becoming a stronger software developer, one project and one problem at a time.
 
 ---
 
-\<!-- ═══════════════════════ TECH STACK ═══════════════════════ -->
+<div align="center">
 
-## ⚡ Tech Stack & Tools
+### `02 / THE ARSENAL`
 
-**Languages**
+*Technologies I work with and tools I use.*
 
-\<p>
-\<img src="[https://skillicons.dev/icons?i=c,cpp,java,python,js,html,css&theme=dark](https://skillicons.dev/icons?i=c,cpp,java,python,js,html,css\&theme=dark)" />
-\</p>
+</div>
 
-**Frontend & Backend**
+<table width="100%">
+<tr>
+<td width="50%" valign="top">
 
-\<p>
-\<img src="[https://skillicons.dev/icons?i=react,nodejs,express,bootstrap,django,flask,fastapi&theme=dark](https://skillicons.dev/icons?i=react,nodejs,express,bootstrap,django,flask,fastapi\&theme=dark)" />
-\</p>
+**◈ PROGRAMMING LANGUAGES**
 
-**Databases & Cloud**
+<img src="https://skillicons.dev/icons?i=java,python,cpp,c,js&theme=dark" />
 
-\<p>
-\<img src="[https://skillicons.dev/icons?i=mongodb,mysql,sqlite,firebase,supabase,gcp&theme=dark](https://skillicons.dev/icons?i=mongodb,mysql,sqlite,firebase,supabase,gcp\&theme=dark)" />
-\</p>
+</td>
+<td width="50%" valign="top">
 
-**Tools & Platforms**
+**◈ FRONTEND DEVELOPMENT**
 
-\<p>
-\<img src="[https://skillicons.dev/icons?i=git,github,vscode,figma,postman,npm,vercel,netlify&theme=dark](https://skillicons.dev/icons?i=git,github,vscode,figma,postman,npm,vercel,netlify\&theme=dark)" />
-\</p>
+<img src="https://skillicons.dev/icons?i=html,css,bootstrap,react&theme=dark" />
 
-**Other Technologies**
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 
-\<p>
-\<img src="[https://skillicons.dev/icons?i=flutter,latex,blender,canva&theme=dark](https://skillicons.dev/icons?i=flutter,latex,blender,canva\&theme=dark)" />
-\</p>
+**◈ BACKEND DEVELOPMENT**
 
----
+<img src="https://skillicons.dev/icons?i=nodejs,express&theme=dark" />
 
-\<!-- ═══════════════════════ PROJECTS ═══════════════════════ -->
+</td>
+<td width="50%" valign="top">
 
-## 🚀 Featured Projects
+**◈ DATABASES**
 
-\<div align="center">
+<img src="https://skillicons.dev/icons?i=mongodb,mysql,firebase&theme=dark" />
 
-\<a href="[https://github.com/priyeshkathe](https://github.com/priyeshkathe)">
-\<img src="[https://github-readme-stats.vercel.app/api/pin/?username=priyeshkathe&repo=Spotify-Clone-CSS&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/pin/?username=priyeshkathe\&repo=Spotify-Clone-CSS\&theme=tokyonight\&hide_border=true)" />
-\</a>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 
-\</div>
+**◈ DEVELOPMENT TOOLS**
 
-> Explore my repositories for more projects, experiments, and development work.
+<img src="https://skillicons.dev/icons?i=git,github,vscode,postman&theme=dark" />
 
----
+</td>
+<td width="50%" valign="top">
 
-\<!-- ═══════════════════════ GITHUB ANALYTICS ═══════════════════════ -->
+**◈ DESIGN & DEPLOYMENT**
 
-## 📊 GitHub Analytics
+<img src="https://skillicons.dev/icons?i=figma,vercel,netlify&theme=dark" />
 
-\<div align="center">
-
-\<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=priyeshkathe&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&rank_icon=github](https://github-readme-stats.vercel.app/api?username=priyeshkathe\&show_icons=true\&theme=tokyonight\&hide_border=true\&include_all_commits=true\&rank_icon=github)" />
-
-\<img width="49%" src="[https://github-readme-streak-stats.demolab.com?user=priyeshkathe&theme=tokyonight&hide_border=true](https://github-readme-streak-stats.demolab.com?user=priyeshkathe\&theme=tokyonight\&hide_border=true)" />
-
-\<img width="49%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=priyeshkathe&layout=compact&theme=tokyonight&hide_border=true&langs_count=8](https://github-readme-stats.vercel.app/api/top-langs/?username=priyeshkathe\&layout=compact\&theme=tokyonight\&hide_border=true\&langs_count=8)" />
-
-\</div>
+</td>
+</tr>
+</table>
 
 ---
 
-## 🏆 GitHub Achievements
+<div align="center">
 
-\<div align="center">
+### `03 / SELECTED WORK`
 
-\<img src="[https://github-profile-trophy.vercel.app/?username=priyeshkathe&theme=tokyonight&no-frame=true&no-bg=true&margin-w=10&column=6](https://github-profile-trophy.vercel.app/?username=priyeshkathe\&theme=tokyonight\&no-frame=true\&no-bg=true\&margin-w=10\&column=6)" width="100%" />
+*Ideas are interesting. Building them is better.*
 
-\</div>
+</div>
+
+<table width="100%">
+<tr>
+<td width="50%" valign="top">
+
+### 🏡 Airbnb Clone
+
+A full-stack accommodation booking application built to explore web application development, backend functionality, and database integration.
+
+**Focus:** Full-Stack Development
+
+</td>
+<td width="50%" valign="top">
+
+### 🤖 FIXON
+
+An AI-driven technical support and automated system recovery project exploring intelligent troubleshooting and system assistance.
+
+**Focus:** AI & Intelligent Systems
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🎵 Spotify Clone
+
+A frontend recreation of Spotify's interface, developed using HTML and CSS.
+
+**Focus:** Frontend Development
+
+</td>
+<td width="50%" valign="top">
+
+### 🌐 Personal Portfolio
+
+My personal developer portfolio showcasing my profile, work, and contact information.
+
+**Focus:** Web Development
+
+[↗ Visit Portfolio](https://priyeshkathe.netlify.app/)
+
+</td>
+</tr>
+</table>
+
+<div align="center">
+
+<a href="https://github.com/priyeshkathe?tab=repositories">
+<img src="https://img.shields.io/badge/VIEW%20ALL%20PROJECTS-00E5FF?style=for-the-badge&logo=github&logoColor=050816"/>
+</a>
+
+</div>
 
 ---
 
-## 🌐 Connect With Me
+<div align="center">
 
-\<div align="center">
+### `04 / GITHUB INTELLIGENCE`
 
-\<a href="[https://linkedin.com/in/Priyeshkathe](https://linkedin.com/in/Priyeshkathe)">
-\<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" />
-\</a>
+*Every contribution is a small part of the journey.*
 
-\<a href="[https://instagram.com/\_priyessh__06](https://instagram.com/_priyessh__06)"> \<img src="[https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram&logoColor=white](https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge\&logo=instagram\&logoColor=white)" /> \</a>
+<br/>
 
-\<a href="mailto\:priyeshkathe1234\@gmail.com"> \<img src="[https://img.shields.io/badge/Gmail-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Gmail-Contact-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)" /> \</a>
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=priyeshkathe&show_icons=true&hide_border=true&bg_color=080D1B&title_color=00E5FF&icon_color=8B5CF6&text_color=C8D3E5&ring_color=00E5FF&rank_icon=github&include_all_commits=true"/>
 
-\<a href="[https://priyeshkathe.netlify.app/](https://priyeshkathe.netlify.app/)"> \<img src="[https://img.shields.io/badge/Portfolio-Explore-00C7B7?style=for-the-badge&logo=googlechrome&logoColor=white](https://img.shields.io/badge/Portfolio-Explore-00C7B7?style=for-the-badge\&logo=googlechrome\&logoColor=white)" /> \</a>
+<img width="49%" src="https://github-readme-streak-stats.demolab.com?user=priyeshkathe&hide_border=true&background=080D1B&ring=00E5FF&fire=8B5CF6&currStreakLabel=00E5FF&sideLabels=C8D3E5&dates=8291AA&currStreakNum=FFFFFF&sideNums=FFFFFF"/>
 
-\</div>
+<br/><br/>
+
+<img width="65%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=priyeshkathe&layout=donut-vertical&hide_border=true&bg_color=080D1B&title_color=00E5FF&text_color=C8D3E5&langs_count=7"/>
+
+<br/><br/>
+
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=priyeshkathe&bg_color=080D1B&color=00E5FF&line=8B5CF6&point=FFFFFF&area=true&hide_border=true&custom_title=CONTRIBUTION%20ACTIVITY"/>
+
+</div>
 
 ---
 
-\<div align="center">
+<div align="center">
 
-### 💭 Developer Mindset
+### `05 / CONTRIBUTION MATRIX`
 
-*"Great things are built one line of code at a time."*
+*Consistency compounds.*
 
-\<img src="[https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight](https://quotes-github-readme.vercel.app/api?type=horizontal\&theme=tokyonight)" />
+<img src="https://raw.githubusercontent.com/priyeshkathe/priyeshkathe/output/github-contribution-grid-snake-dark.svg" width="100%" alt="GitHub contribution snake animation"/>
 
-\<br/>
+</div>
 
-\<img src="[https://komarev.com/ghpvc/?username=priyeshkathe&label=PROFILE+VIEWS&color=00D9FF&style=flat-square](https://komarev.com/ghpvc/?username=priyeshkathe\&label=PROFILE+VIEWS\&color=00D9FF\&style=flat-square)" />
+---
 
-\<br/>\<br/>
+<div align="center">
 
-**Thanks for visiting! Let's build something amazing. 🚀**
+### `06 / BEYOND THE CODE`
 
-\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=100&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:0f2027,50:203a43,100:2c5364\&height=100\&section=footer)" width="100%" />
+**Find me across the internet.**
 
-\</div>
+<br/>
+
+<a href="https://linkedin.com/in/Priyeshkathe">
+<img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+<a href="https://instagram.com/_priyessh__06">
+<img src="https://img.shields.io/badge/INSTAGRAM-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/>
+</a>
+<a href="mailto:priyeshkathe1234@gmail.com">
+<img src="https://img.shields.io/badge/EMAIL-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
+<a href="https://priyeshkathe.netlify.app/">
+<img src="https://img.shields.io/badge/WEBSITE-00B8D9?style=for-the-badge&logo=googlechrome&logoColor=white"/>
+</a>
+
+<br/><br/>
+
+<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dark"/>
+
+<br/><br/>
+
+```text
+while (alive) {
+    learn();
+    build();
+    improve();
+    repeat();
+}
+```
+
+**Thanks for exploring my digital space.**
+
+<sub>DESIGNED WITH CURIOSITY · POWERED BY COFFEE & CODE</sub>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:170D2E,50:101B35,100:050816&height=120&section=footer"/>
+
+</div>
